@@ -1,0 +1,26 @@
+{
+  "name": "lezama/wa-identity-bridge",
+  "description": "Signed magic-link primitives + optional WP_User resolver so any WordPress plugin can offer a WhatsApp-as-auth flow.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "Miguel Lezama",
+      "homepage": "https://github.com/lezama"
+    }
+  ],
+  "require": {
+    "php": ">=8.1"
+  },
+  "require-dev": {
+    "squizlabs/php_codesniffer": "^3.10",
+    "wp-coding-standards/wpcs": "^3.1",
+    "phpcompatibility/phpcompatibility-wp": "^2.1"
+  },
+  "minimum-stability": "stable",
+  "config": {
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true
+    }
+  }
+}
