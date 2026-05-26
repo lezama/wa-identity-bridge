@@ -38,6 +38,9 @@ plugin's bootstrap reads the configured filters and wires the role +
 endpoint. Calling it twice from two different consumers is safe
 (idempotent).
 
+Full integration patterns (Mantia, WP Carpeta, read-only signed URLs):
+see [`docs/consumer-integration.md`](docs/consumer-integration.md).
+
 ## What it does
 
 Two layers, both optional:
